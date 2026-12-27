@@ -1,0 +1,10 @@
+{
+  "ngram_len": 3,
+  "keys": [15485863, 32452843],
+  "carrier_bits": 4,
+  "candidate_top_k": 64,
+  "align_ngram_prefix": true,
+  "repeated_prefix_policy": "skip",
+  "entropy_adapt_enable": false,
+  "kgw_delta": 1.0
+}
