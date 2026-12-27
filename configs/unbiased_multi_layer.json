@@ -1,0 +1,21 @@
+{
+  "ngram_len": 4,
+  "keys": [15485863, 32452843],
+  "carrier_bits": 4,
+  "candidate_top_k": 64,
+  "ot_solver": "sinkhorn",
+  "sinkhorn_backend": "pot",
+  "sinkhorn_reg": 0.1,
+  "sinkhorn_num_iters": 200,
+  "sinkhorn_stop_threshold": 0.000001,
+  "fallback_to_original": true,
+  "target_beta": 2.0,
+  "align_ngram_prefix": true,
+  "repeated_prefix_policy": "skip",
+  "entropy_adapt_enable": false,
+  "entropy_adapt_mode": "exact",
+  "entropy_adapt_min_ratio": 0.0,
+  "entropy_adapt_fixed_temps": [1.5, 2.0],
+  "multi_layer_delta": 1.0,
+  "multi_layer_alpha": 1.0
+}
